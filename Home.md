@@ -1,0 +1,1 @@
+This project demonstrates the setup of a microservices architecture using .NET Core and Ocelot as the API Gateway. It involves creating multiple services and configuring an API Gateway to route and manage communication between these services efficiently.
